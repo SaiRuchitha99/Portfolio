@@ -3,52 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sai Ruchitha Babu - Portfolio</title>
+    <title>Sai Ruchitha Babu Chiruvanur Ramesh Babu | Data Analytics Portfolio</title>
+    <meta name="description" content="Portfolio of Sai Ruchitha Babu Chiruvanur Ramesh Babu, a data analyst and cloud data engineer focused on quality operations, reporting, and cloud analytics.">
     <link rel="stylesheet" href="styles.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-    <nav id="navbar">
+    <nav id="navbar" aria-label="Main navigation" role="navigation">
         <div class="container">
             <div class="nav-content">
-                <a href="#" class="logo"></a>
+                <a href="#home" class="logo">
+                    <span class="sr-only">Sai Ruchitha</span>
+                    Sai Ruchitha
+                </a>
                 <div class="desktop-menu">
                     <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
                     <a href="#projects">Projects</a>
+                    <a href="#credentials">Credentials</a>
                     <a href="#contact">Contact</a>
                 </div>
-                <button class="mobile-menu-btn" aria-label="Toggle menu">
-                    <i data-lucide="menu"></i>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
+                    <i data-lucide="menu" aria-hidden="true"></i>
+                    <i data-lucide="x" aria-hidden="true"></i>
                 </button>
             </div>
-            <div class="mobile-menu">
+            <div class="mobile-menu" id="mobile-menu">
                 <a href="#about">About</a>
+                <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
+                <a href="#credentials">Credentials</a>
                 <a href="#contact">Contact</a>
             </div>
         </div>
     </nav>
 
-    <header class="hero">
+    <header id="home" class="hero">
         <div class="bg-gradient"></div>
         <div class="container">
             <div class="hero-content">
-                <div class="welcome-tag">Welcome to my portfolio</div>
                 <h1>Hi, I'm <span class="gradient-text">Sai Ruchitha</span></h1>
-                <p>Analytics & Machine Learning | Power BI, SQL, Python | Cloud & SAP S/4HANA Migration Specialist.</p>
+                <p>Data Analyst &amp; Cloud Data Engineer focused on quality operations, reporting, and cloud analytics.</p>
                 <div class="cta-buttons">
                     <a href="#contact" class="primary-btn">
                         Let's talk
                         <i data-lucide="arrow-right"></i>
                     </a>
                     <div class="social-links">
-                        <a href="https://github.com/ruchi-lab" target="_blank" rel="noopener noreferrer">
+                        <a href="https://github.com/ruchi-lab" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
                             <i data-lucide="github"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/sairuchithababu/" target="_blank" rel="noopener noreferrer">
+                        <a href="https://www.linkedin.com/in/sairuchithababu/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
                             <i data-lucide="linkedin"></i>
                         </a>
-                        <a href="mailto:ruchithababu99@gmail.com">
+                        <a href="mailto:ruchithababu99@gmail.com" aria-label="Email Sai Ruchitha">
                             <i data-lucide="mail"></i>
                         </a>
                     </div>
@@ -58,240 +66,221 @@
     </header>
 
 
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="underline"></div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>A data-driven business analyst passionate about transforming complex information into clear, actionable insights. Skilled in Power BI, SQL, Python, and cloud technologies to deliver solutions that drive decision-making and business impact. With a strong foundation in analytics and machine learning, known for tackling tough challenges with strategic, data-centered approaches. Committed to delivering work that is not only powerful and precise but also easy to understand and implement—ensuring that insights lead to meaningful results.</p>
-                </div>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i data-lucide="code-2"></i>
-                        <h3>Programming Languages</h3>
-                        <p>Python, SQL, Java, C, R</p>
-                    </div>
-                    <div class="skill-card">
-                        <i data-lucide="cpu"></i>
-                        <h3>Database Systems</h3>
-                        <p>SQL Server, MySQL, MongoDB, DynamoDB</p>
-                    </div>
-                    <div class="skill-card">
-                        <i data-lucide="globe-2"></i>
-                        <h3>Data Analytics & Visualization</h3>
-                        <p>Power BI, Matplotlib, Seaborn, Tableau, Dashboard Creation</p>
-                    </div>
-                    <div class="skill-card">
-                        <i data-lucide="sparkles"></i>
-                        <h3>Cloud Technologies</h3>
-                        <p>AWS (S3, Redshift, Athena), Azure Databricks
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2>Featured Projects</h2>
-            <div class="underline"></div>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=80" 
-                         alt="Content Generator">
-                    <div class="project-content">
-                        <h3>Content Generator</h3>
-                        <p>An AI-powered content generation platform that creates engaging, SEO-optimized content using advanced natural language processing.</p>
-                        <div class="project-links">
-                            <!-- <a href="#" class="primary-btn">
-                                Demo
-                                <i data-lucide="external-link"></i>
-                            </a> -->
-                            <a href="https://github.com/ruchi-lab/ContentGenerator" class="secondary-btn">
-                                Code
-                                <i data-lucide="github"></i>
-                            </a>
+    <main>
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-layout">
+                    <div class="about-card">
+                        <h3>My Background</h3>
+                        <div class="about-text">
+                            <p>I have over five years of experience in analytics, reporting, quality operations, and cloud data engineering. At Franke Foodservice Systems, I use Oracle SQL and advanced Excel to investigate warranty costs and recurring failures, identify drivers of the cost of poor quality (COPQ), and help teams prioritize reliability improvements.</p>
+                            <p>My work also includes automating reporting with Python, SQL, and DAX, building Power BI dashboards with Azure Databricks and Power Apps, optimizing ETL and AWS and Azure analytics pipelines, migrating SAP data at scale, and deploying AI agents with real-time retrieval.</p>
                         </div>
                     </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=800&q=80" 
-                         alt="Adult Income Prediction">
-                    <div class="project-content">
-                        <h3>Adult Income Prediction</h3>
-                        <p>Machine learning model analyzing census data to predict income levels, featuring interactive visualizations and detailed statistical analysis.</p>
-                        <div class="project-links">
-                            <!-- <a href="#" class="primary-btn">
-                                Demo
-                                <i data-lucide="external-link"></i>
-                            </a> -->
-                            <a href="https://github.com/ruchi-lab/Prediction-of-Adult-Income-based-on-Census-Data" class="secondary-btn">
-                                Code
-                                <i data-lucide="github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" 
-                         alt="Healthcare Data Analysis">
-                    <div class="project-content">
-                        <h3>Healthcare Data Analysis</h3>
-                        <p>Comprehensive healthcare data analysis platform using Azure Databricks, providing insights into patient care and operational efficiency.</p>
-                        <div class="project-links">
-                            <!-- <a href="#" class="primary-btn">
-                                Demo
-                                <i data-lucide="external-link"></i>
-                            </a> -->
-                            <a href="https://github.com/ruchi-lab/Healthcare-Data-Analysis-Using-Azure-Databricks" class="secondary-btn">
-                                Code
-                                <i data-lucide="github"></i>
-                            </a>
+                    <div class="skills-container">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon"><i data-lucide="code-2"></i></div>
+                                <h3>Programming</h3>
+                                <p>Python, SQL, Oracle SQL, shell scripting</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i data-lucide="cpu"></i></div>
+                                <h3>Databases</h3>
+                                <p>Oracle, SQL Server, MySQL, Snowflake, DynamoDB, MongoDB, Pinecone</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i data-lucide="globe-2"></i></div>
+                                <h3>Analytics</h3>
+                                <p>Power BI (DAX), Power Apps, Excel, Tableau, pandas, Matplotlib, Seaborn</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i data-lucide="cloud"></i></div>
+                                <h3>Cloud</h3>
+                                <p>AWS (S3, Redshift, Glue), Azure Databricks, Docker, GCP</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i data-lucide="chart-no-axes-combined"></i></div>
+                                <h3>Quality</h3>
+                                <p>COPQ, Warranty Analysis, Root Cause, Forecasting</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i data-lucide="brain"></i></div>
+                                <h3>AI & ML</h3>
+                                <p>LangChain, TensorFlow, PyTorch, Hugging Face, RAG, FastAPI</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon"><i data-lucide="scan"></i></div>
+                                <h3>Computer Vision</h3>
+                                <p>YOLO, Image Classification, Object Detection</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="work-experience">
-        <div class="container">
-            <h2>Work Experience</h2>
-            <div class="underline"></div>
-            <div class="timeline">
-                <div class="timeline-block">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content right">
-                        <h3>AI Developer at EasyBee AI</h3>
-                        <span class="date">November 2024 - Present</span>
-    
-                        <ul>
-                            <li>Developed custom AI agents for Self-Storage, Logistics, and Government service portals, enabling the public to complete bookings, data retrieval, and form submissions with minimal effort.</li>
-                            <li>Designed and implemented Retrieval-Augmented Generation (RAG) pipelines by storing knowledge bases in Pinecone and enabling real-time retrieval to enhance accuracy and contextual relevance.</li>
-                            <li>Leveraged LangChain, Langfuse, Ragas, Cursor AI, and Amazon Bedrock to create scalable, production-ready AI workflows tailored to specific business use cases.</li>
-                            <li>Built customer-facing APIs with OpenAPI documentation, reducing support resolution time and improving integration clarity for client development teams.</li>
-                            <li>Implemented OCR pipelines using Tesseract to extract structured information from unstructured documents, streamlining downstream data processing.</li>
-                            <li>Deployed AI agents using FastAPI and Docker, ensuring scalability, smooth backend integration, and reliable performance.</li>
-                            <li>Provided real-time deployment support by troubleshooting, resolving issues, and optimizing agent performance during rollout.</li>
-                        </ul>
 
+        <section id="experience" class="work-experience">
+            <div class="container">
+                <h2>Work Experience</h2>
+                <div class="underline"></div>
+                <div class="timeline">
+                    <div class="timeline-block">
+                        <article class="timeline-content">
+                            <h3>Quality Operations Data Analyst at Franke Foodservice Systems</h3>
+                            <span class="date">January 2026 – Present · USA</span>
+                            <ul>
+                                <li>Delivered ad hoc reports to leadership to guide warranty cost reduction and product reliability decisions. Used the enterprise COPQ Cube to investigate variances across products and financial categories and identify cost drivers.</li>
+                                <li>Queried enterprise Oracle schemas to join and validate service, incident, product, warranty, and cost data for reporting and root cause analysis.</li>
+                                <li>Built Excel dashboards with PivotTables, advanced filters, and lookups to track service incidents, repair categories, and part failure trends. Used waterfall charts to explain warranty cost movements and recurring component failures.</li>
+                                <li>Validated, cleaned, and deduplicated service records using serial numbers and incident data to identify repeat repairs.</li>
+                                <li>Analyzed freight costs, carrier damage, and shipping errors. Partnered with quality engineering, logistics, supply chain, and service operations to investigate variances and support corrective actions.</li>
+                            </ul>
+                        </article>
                     </div>
-                </div>
-                <div class="timeline-block">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content right">
-                        <h3>Senior Systems Engineer at Infosys</h3>
-                        <span class="date">April 2021 - December 2022</span>
-    
-                        <ul>
-                            <li>Spearheaded a data migration project from legacy systems to SAP S/4HANA, reducing data latency by 25% through data cleansing and optimization techniques.</li>
-                            <li>Developed and automated data pipelines using Python and SQL, streamlining the build, test, and deployment processes for data workflows..</li>
-                            <li>Gathered business requirements from the Finance and Operations teams (Procter & Gamble) to implement advanced data replication and reporting solutions,
-                                reducing operational costs by 20%.</li>
-                            <li>Utilized Snowflake for data storage and processing in big data environments, optimizing performance for large-scale datasets</li>
-                            <li>I presented data migration outcomes and performance metrics to senior stakeholders, reducing issue resolution times by 15%.</li>
-                            <li>Documented technical specifications and process improvements for the SAP migration, ensuring all configurations met business process 
-                                objectives.
-                            <li>Responsibilities included developing and maintaining high-performance web applications using a variety of technologies and frameworks.</li>       
-                        </ul>
+                    <div class="timeline-block">
+                        <article class="timeline-content">
+                            <h3>AI Developer at EasyBee AI</h3>
+                            <span class="date">November 2024 – December 2025 · Boston, USA</span>
+                            <ul>
+                                <li>Built and deployed generative AI agents for hospitality, self-storage, and industrial operations using Voiceflow, LangChain, Amazon Bedrock, FastAPI, and Docker.</li>
+                                <li>Built RAG pipelines with Pinecone for real-time knowledge retrieval. Used system logs, user interactions, Langfuse, and Ragas to evaluate performance and refine prompts and retrieval.</li>
+                                <li>Maintained customer-facing APIs with OpenAPI documentation and built Tesseract OCR pipelines to extract structured data from documents.</li>
+                            </ul>
+                        </article>
                     </div>
-                </div>
-                <div class="timeline-block">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content left">
-                        <h3>Data Analyst at Labcorp</h3>
-                        <span class="date">Janaury 2020 - March 2021</span>
-                        
-                        <ul>
-                            <li>Developed Power BI dashboards to track performance metrics across multiple teams, improving productivity insights by 50%.</li>
-                            <li>Assisted in data migration tasks from SQL Server, ensuring data integrity and optimizing ETL processes to support efficient reporting.</li>
-                            <li>Conducted advanced analytics on clinical trial data involving over 1,000 patient records, using Python and SQL to derive actionable insights that improved trial
-                                efficiency by 20%.</li>
-                            <li>Worked with AWS cloud technologies to handle data storage and processing tasks, gaining familiarity with data integration tools like Informatica to streamline data
-                                workflows across systems.</li>
-                            <li>Developed comprehensive reports that enabled senior management to make data-driven decisions, aligning departmental KPIs with organizational goals.</li>
-                        </ul>
+                    <div class="timeline-block">
+                        <article class="timeline-content">
+                            <h3>Senior Software Engineer at Infosys</h3>
+                            <span class="date">April 2021 – December 2022</span>
+                            <ul>
+                                <li>Migrated 500+ SAP ECC tables to S/4HANA with SAP SLT and IDoc, achieving 95% real-time replication with zero data loss. Synchronized critical material, vendor, and customer records.</li>
+                                <li>Optimized replication filters, delta processing, and more than 30 weekly batch jobs, cutting system lag by 20% and migration time by 30%.</li>
+                                <li>Led migration audits, disaster recovery planning, and performance tuning, reducing user incidents by 15%. Documented and automated replication processes, reducing manual work by 40%.</li>
+                            </ul>
+                        </article>
                     </div>
-                </div>
-                <!-- Additional blocks for more experience entries -->
-            </div>
-        </div>
-    </section>
-    
-
-    <!-- <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="underline"></div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>I'm a passionate software engineer with extensive experience in building web applications.
-                       My expertise includes React, Node.js, and cloud technologies, with a strong focus on creating
-                       scalable and maintainable solutions.</p>
-                    <p>I love solving complex problems and creating elegant solutions that provide real value.
-                       My commitment to clean code and best practices ensures that my solutions are not just
-                       functional, but also sustainable and easy to maintain.</p>
-                </div>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i data-lucide="code-2"></i>
-                        <h3>Frontend Development</h3>
-                        <p>React, TypeScript, Tailwind</p>
-                    </div>
-                    <div class="skill-card">
-                        <i data-lucide="cpu"></i>
-                        <h3>Backend Development</h3>
-                        <p>Node.js, Python, APIs</p>
-                    </div>
-                    <div class="skill-card">
-                        <i data-lucide="globe-2"></i>
-                        <h3>Cloud Services</h3>
-                        <p>AWS, Azure, DevOps</p>
-                    </div>
-                    <div class="skill-card">
-                        <i data-lucide="sparkles"></i>
-                        <h3>UI/UX Design</h3>
-                        <p>Figma, User Experience</p>
+                    <div class="timeline-block">
+                        <article class="timeline-content">
+                            <h3>Data Management Engineer at LabCorp</h3>
+                            <span class="date">January 2020 – March 2021</span>
+                            <ul>
+                                <li>Built 10+ interactive dashboards for workforce metrics and workflows, improving productivity visibility by 60% across seven teams.</li>
+                                <li>Consolidated multiple systems into unified reporting for real-time quality metrics and operational KPIs. Presented trends to leadership to inform operational decisions.</li>
+                                <li>Enabled Power BI writeback through Power Apps and automated reports with DAX and Python, increasing reporting accuracy by 25%.</li>
+                            </ul>
+                        </article>
                     </div>
                 </div>
             </div>
-        </div>
-    </section> -->
+        </section>
 
-    <section id="contact" class="contact">
-        <div class="bg-gradient"></div>
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <div class="underline"></div>
-            <div class="contact-content">
-                <i data-lucide="mail"></i>
-                <p>I'm always open to new opportunities and interesting projects.
-                   Let's create something amazing together!</p>
-                <a href="mailto:ruchithababu99@gmail.com" class="primary-btn">
-                    Say Hello
-                    <i data-lucide="send"></i>
-                </a>
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                             alt="AI Content Generator - Reddit data analysis with VADER sentiment and GPT-3.5 Turbo" loading="lazy">
+                        <div class="project-content">
+                            <h3>AI-Powered Content Idea Generator</h3>
+                            <p>Analyzed Reddit posts to identify trending topics. Combined VADER sentiment analysis with GPT-3.5 Turbo to generate content ideas informed by trends and audience sentiment.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/ruchi-lab/ContentGenerator" class="secondary-btn">
+                                    View code
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                             alt="Adult Income Prediction - U.S. Census data with Python ML model and data visualization" loading="lazy">
+                        <div class="project-content">
+                            <h3>Prediction of Adult Income</h3>
+                            <p>Built a Python classification model using U.S. Census data. Cleaned missing values, engineered features, and visualized demographic trends with Matplotlib and Seaborn.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/ruchi-lab/Prediction-of-Adult-Income-based-on-Census-Data" class="secondary-btn">
+                                    View code
+                                    <i data-lucide="github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <section id="credentials" class="credentials">
+            <div class="container">
+                <h2>Education &amp; Credentials</h2>
+                <div class="credentials-grid">
+                    <article class="credential-card">
+                        <div class="credential-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <h3>Education</h3>
+                        <p class="credential-text"><strong>University of Massachusetts Dartmouth</strong><br><span class="credential-detail">Master's in Data Science · GPA: 3.9</span></p>
+                        <p class="credential-extra">Secretary, Cyber Secure Computing Club</p>
+                    </article>
+                    <article class="credential-card">
+                        <div class="credential-icon">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <h3>Awards</h3>
+                        <ul class="credential-list">
+                            <li><strong>LaunchAThon 2nd Prize ($2,000)</strong> - No-code AI chatbot builder with GPT-4, NVIDIA NeMo</li>
+                            <li><strong>Women in AI Innovation Award</strong> - COIL haircare platform with AWS Bedrock</li>
+                        </ul>
+                    </article>
+                    <article class="credential-card">
+                        <div class="credential-icon">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <h3>Certifications</h3>
+                        <ul class="credential-list">
+                            <li>Google Advanced Data Analytics Specialization</li>
+                            <li>AWS Solutions Architect</li>
+                            <li>Six Sigma Green Belt</li>
+                            <li>Data Science Tools & Data Visualization (Python)</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="bg-gradient"></div>
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <div class="contact-content">
+                    <i data-lucide="mail"></i>
+                    <p>Get in touch about data analytics, quality operations, or cloud data engineering opportunities.</p>
+                    <a href="mailto:ruchithababu99@gmail.com" class="primary-btn">
+                        Say Hello
+                        <i data-lucide="send"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
 
     <footer>
         <div class="container">
             <div class="footer-content">
-                <p>© <span id="year"></span> Sairuchitha Babu. All rights reserved.</p>
+                <p>© <span id="year"></span> Sai Ruchitha Babu Chiruvanur Ramesh Babu</p>
                 <div class="social-links">
-                    <a href="https://github.com/ruchi-lab" target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/ruchi-lab" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
                         <i data-lucide="github"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/sairuchithababu/" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.linkedin.com/in/sairuchithababu/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
                         <i data-lucide="linkedin"></i>
                     </a>
-                    <a href="mailto:ruchithababu99@gmail.com">
+                    <a href="mailto:ruchithababu99@gmail.com" aria-label="Email Sai Ruchitha">
                         <i data-lucide="mail"></i>
                     </a>
                 </div>
